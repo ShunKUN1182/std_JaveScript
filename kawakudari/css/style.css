@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+header {
+    height: 60px;
+    width: 100vw;
+    background-color: #e60012;
+    color: #fff;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    nav {
+        ul {
+            display: flex;
+            gap: 20px;
+
+            li {
+                a {
+                    text-decoration: none;
+                    color: #fff;
+                    font-size: 12px;
+                    font-weight: bold;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
+    }
+}
+
+.mainvisual {
+    width: 100vw;
+    height: 600px;
+    background-image: url(../images/26880556_m.jpg);
+    position: relative;
+    animation: 10s mainvisualChange infinite;
+
+    h2 {
+        font-size: 40px;
+        color: #fff;
+        position: absolute;
+        top: 200px;
+        left: 50px;
+        background-color: #000;
+    }
+}
+
+@keyframes mainvisualChange {
+    0% {
+        background-image: url(../images/26880556_m.jpg);
+    }
+
+    25% {
+        background-image: url(../images/Daruma.jpg);
+    }
+
+    50% {
+        background-image: url(../images/shake_n\ step.jpg);
+    }
+
+    75% {
+        background-image: url(../images/にゃん雀.jpg);
+    }
+
+    100% {
+        background-image: url(../images/26880556_m.jpg);
+    }
+}
+
+.about_wrap {
+    padding-top: 60px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0 10vw;
+
+    img {
+        width: 500px;
+        object-fit: cover;
+        border-radius: 16px;
+    }
+
+    div {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+        margin-top: 60px;
+
+        h2 {
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 14px;
+            text-align: center;
+        }
+    }
+}
+
+.new_game {
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    h3 {
+        font-size: 24px;
+    }
+
+    img {
+        width: 30vw;
+    }
+
+    div {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 12px;
+
+        h3 {
+            margin-top: 32px;
+        }
+
+        p {
+            font-size: 14px;
+            padding: 0 360px;
+            text-align: center;
+        }
+    }
+}
+
+.game_wrap {
+    h2 {
+        font-size: 32px;
+        text-align: center;
+        margin-top: 80px;
+        margin-bottom: 20px;
+    }
+
+    .game_box {
+        display: flex;
+        justify-content: center;
+        margin: 0 10vw;
+        gap: 40px;
+
+        .game_item {
+            width: 400px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+
+            img {
+                width: 100%;
+                border-radius: 8px 8px 0 0;
+            }
+
+            div {
+                padding: 16px;
+
+                h1 {
+                    font-size: 24px;
+                }
+
+                p {
+                    margin-top: 8px;
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    a {
+        margin: 40px auto;
+        border-radius: 8px;
+        text-decoration: none;
+        color: #fff;
+        background-color: #e60012;
+        font-size: 16px;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 400px;
+        height: 60px;
+        /* padding: 12px 32px; */
+    }
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
